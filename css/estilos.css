@@ -1,0 +1,128 @@
+/* === ESTRUCTURA GENERAL === */
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: #f4f6f8;
+  color: #333;
+}
+
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 230px;
+  height: 100%;
+  background: #004d40;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  padding-top: 20px;
+}
+
+.sidebar h2 {
+  text-align: center;
+  font-size: 22px;
+  margin-bottom: 30px;
+  color: #fff;
+}
+
+.sidebar a {
+  color: white;
+  padding: 12px 20px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.sidebar a:hover {
+  background: #00796b;
+}
+
+.sidebar .logout {
+  margin-top: auto;
+  background: #d32f2f;
+  text-align: center;
+}
+
+.main-content {
+  margin-left: 230px;
+  padding: 30px;
+}
+
+header {
+  font-size: 22px;
+  font-weight: bold;
+  color: #004d40;
+  margin-bottom: 25px;
+}
+
+/* === TARJETAS === */
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 25px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* === FORMULARIO === */
+form label {
+  font-weight: bold;
+  display: block;
+  margin-bottom: 5px;
+  color: #004d40;
+}
+
+form input[type="text"],
+form input[type="number"],
+form input[type="date"] {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  transition: border-color 0.3s;
+}
+
+form input:focus {
+  border-color: #00796b;
+  outline: none;
+}
+
+form input[type="submit"] {
+  background: #00796b;
+  color: white;
+  padding: 10px 25px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+form input[type="submit"]:hover {
+  background: #004d40;
+}
+
+/* === TABLA === */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  text-align: center;
+  padding: 10px;
+}
+
+th {
+  background: #004d40;
+  color: white;
+}
+
+tr:nth-child(even) {
+  background: #f2f2f2;
+}
+
+tr:hover {
+  background: #e0f2f1;
+}
